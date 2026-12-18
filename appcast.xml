@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Cadence Updates</title>
+    <link>https://github.com/lifeofjer/cadence-releases</link>
+    <description>Signed and notarized macOS releases for Cadence.</description>
+    <language>en</language>
+    <item>
+      <title>Version 1.0.0</title>
+      <pubDate>Fri, 18 Dec 2026 16:40:58 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Initial notarized release of Cadence — 100% local macOS Voice Gym with retro '90s teal theme, real-time tone & cadence coaching, profanity guard, and automatic Sparkle 2 updates.</p>]]></description>
+      <enclosure url="https://github.com/lifeofjer/cadence-releases/releases/download/v1.0.0/Cadence-1.0.0-arm64.dmg" length="24597817" type="application/octet-stream" sparkle:edSignature="zWqVL/rN4hr9sTeACwAel9u8fagJcglwirp25vGjVdu9zWye+y363dsjd0ULC9k5AjV4DHCCAqaND/0fIuklBQ==" />
+    </item>
+  </channel>
+</rss>
