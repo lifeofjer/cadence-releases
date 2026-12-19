@@ -6,6 +6,15 @@
     <description>Signed and notarized macOS releases for Cadence.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.1</title>
+      <pubDate>Sat, 19 Dec 2026 15:19:06 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixed startup audio-tap crash with USB/Bluetooth audio setups, fixed dispatch deadlock on monitor/AirPods/sleep-wake switches, eliminated multi-display menu bar CPU spike, sped up cached startup, and enabled reopening the Voice Gym window from Spotlight and Applications.</p>]]></description>
+      <enclosure url="https://github.com/lifeofjer/cadence-releases/releases/download/v1.0.1/Cadence-1.0.1-arm64.dmg" length="24610685" type="application/octet-stream" sparkle:edSignature="Xpe2TBFxUW3vWk+kaw0xVxsrPSJnS8il9GNvoISaCh2Q3LySPBxco0iXs/2JYTZrugDliLLR1UJRbi5SMdeVBQ==" />
+    </item>
+    <item>
       <title>Version 1.0.0</title>
       <pubDate>Fri, 18 Dec 2026 16:40:58 GMT</pubDate>
       <sparkle:version>1</sparkle:version>
