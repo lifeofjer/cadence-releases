@@ -6,6 +6,15 @@
     <description>Signed and notarized macOS releases for Cadence.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Sun, 20 Dec 2026 23:12:37 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixed daily stats rollover so counters, Presence score, and elapsed clean streak update automatically every midnight, on wake, every minute, and on Pause/Resume—whether listening or paused. Prior-day Recent Moments now clearly show 'Yesterday' or the date.</p>]]></description>
+      <enclosure url="https://github.com/lifeofjer/cadence-releases/releases/download/v1.0.2/Cadence-1.0.2-arm64.dmg" length="24616218" type="application/octet-stream" sparkle:edSignature="k52PqUWeyhPkU1g4/mFlBNejXdZXsUOWF+198WSW7BrrJRKMTtMoladQWU6cCYUP1Pi0x7CkhDeGNoIYChO+Cg==" />
+    </item>
+    <item>
       <title>Version 1.0.1</title>
       <pubDate>Sat, 19 Dec 2026 15:19:06 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
