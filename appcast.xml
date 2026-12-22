@@ -6,6 +6,15 @@
     <description>Signed and notarized macOS releases for Cadence.</description>
     <language>en</language>
     <item>
+      <title>Version 1.0.3</title>
+      <pubDate>Tue, 22 Dec 2026 02:54:42 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Strict privacy upgrade: removed all spoken transcript storage and the Recent Analyzed Utterances transcript log from Gym Log, switched CSV export and live reset cards to metrics-only, and added an automatic SQLite migration + VACUUM that physically erases any legacy transcripts from disk while preserving your numeric streaks and trends.</p>]]></description>
+      <enclosure url="https://github.com/lifeofjer/cadence-releases/releases/download/v1.0.3/Cadence-1.0.3-arm64.dmg" length="24589982" type="application/octet-stream" sparkle:edSignature="W/mK8rPXk6VTGQzqnyd40uP+4IgC8vuSxkdCm+x0eXSX082a/iZgoPOggw4yVKaqxVoAxAms5wKY2C/CkztaCg==" />
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Sun, 20 Dec 2026 23:12:37 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
